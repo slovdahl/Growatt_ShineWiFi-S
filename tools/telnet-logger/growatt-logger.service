@@ -1,0 +1,16 @@
+[Unit]
+Description=Growatt Shine WiFi telnet debug logger
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+Environment=GROWATT_HOST=10.20.30.40
+Environment=GROWATT_PORT=23
+Environment=GROWATT_LOGFILE=/var/log/growatt/growatt.log
+ExecStart=/opt/growatt-logger/log-growatt.sh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

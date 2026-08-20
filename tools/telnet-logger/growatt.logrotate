@@ -1,0 +1,9 @@
+/var/log/growatt/growatt.log {
+    daily
+    rotate 90
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}
